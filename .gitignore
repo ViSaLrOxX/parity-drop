@@ -1,0 +1,6 @@
+build/*.jar
+out/
+.idea/workspace.xml
+build/
+dist/
+*.class
